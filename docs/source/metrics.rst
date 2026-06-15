@@ -41,6 +41,15 @@ Optical Flow
 .. autofunction:: aepe
 .. autoclass:: AEPE
 
+Pose
+----
+
+.. autofunction:: angle_error_mat
+.. autofunction:: angle_error_vec
+.. autofunction:: translation_ate
+.. autofunction:: pose_errors
+.. autofunction:: auc_from_errors
+
 Monitoring
 ----------
 
